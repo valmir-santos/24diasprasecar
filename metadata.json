@@ -1,0 +1,6 @@
+{
+  "name": "Desafio 24 Dias para Secar",
+  "description": "Elimine de 5 a 7kg em 24 dias com alimentos que você tem em casa. Kit com 5 e-books: receitas fit, sucos detox, doces e salgados fit. Acesso imediato. Garantia de 7 dias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
